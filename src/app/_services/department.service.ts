@@ -6,7 +6,6 @@ import { environment } from '../../environments/environment';
 import { GeneralResponse } from '../_models/general-response';
 import { DepartmentReadDto } from '../_models/department-read-dto';
 import { DepartmentAddDto } from '../_models/department-add-dto';
-import { DepartmentUpdateDto } from '../_models/department-update-dto';
 
 
 @Injectable({
