@@ -1,0 +1,57 @@
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Departments</h2>
+
+        <a routerLink="/departments/add" class="btn btn-primary">
+            Add Department
+        </a>
+    </div>
+
+    <table class="table table-striped table-bordered">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Code</th>
+                <th>Description</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr *ngFor="let dept of departments">
+
+                <td>{{dept.id}}</td>
+
+                <td>{{dept.departmentName}}</td>
+
+                <td>{{dept.departmentCode}}</td>
+
+                <td>{{dept.departmentDescription}}</td>
+
+                <td>
+
+                    <a [routerLink]="['/departments', dept.id]" class="btn btn-info btn-sm me-2">
+                        View
+                    </a>
+
+                    <a [routerLink]="['/departments/edit', dept.id]" class="btn btn-warning btn-sm me-2">
+                        Edit
+                    </a>
+
+                    <button class="btn btn-danger btn-sm" (click)="delete(dept.id)">
+                        Delete
+                    </button>
+
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>

@@ -1,0 +1,64 @@
+<div class="container mt-4">
+
+    <div class="mb-3">
+
+        <a routerLink="/departments" class="btn btn-secondary">
+
+            Back To List
+        </a>
+
+    </div>
+
+    <div class="card">
+        <div class="container mt-4">
+
+            <div class="card">
+
+                <div class="card-header">
+                    Update Department
+                </div>
+
+                <div class="card-body">
+
+                    <form [formGroup]="form" (ngSubmit)="submit()">
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Department Name
+                            </label>
+
+                            <input class="form-control" formControlName="departmentName">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Department Code
+                            </label>
+
+                            <input class="form-control" formControlName="departmentCode">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Description
+                            </label>
+
+                            <textarea class="form-control" rows="3" formControlName="departmentDescription">
+                    </textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning">
+
+                            Update
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
